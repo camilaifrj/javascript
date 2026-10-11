@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Comandos JavaScript e Exemplos</title>
+  <style>
+    .def {
+      background-color: #f4f4f4;
+      padding: 15px;
+      border-left: 4px solid #f3db1b;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Definições dos Principais Comandos JavaScript</h2>
+  <div class="def">
+    <ul>
+      <li><code><b>&lt;script&gt;</b></code>: Insere códigos JavaScript na página HTML </li>
+      <li><code><b>document.getElementById("id")</b></code>: Seleciona um elemento HTML pelo seu ID </li>
+      <li><code><b>.innerHTML</b></code>: Altera ou insere conteúdo HTML (incluindo tags) dentro de um elemento </li>
+      <li><code><b>.innerText</b></code>: Altera ou insere apenas texto puro dentro de um elemento </li>
+      <li><code><b>document.write()</b></code>: Escreve conteúdo diretamente no documento  </li>
+      <li><code><b>window.alert()</b></code> (ou <code>alert()</code>): Exibe uma caixa de alerta pop-up na tela</li>
+      <li><code><b>console.log()</b></code>: Exibe mensagens no console do navegador (usado para depuração) </li>
+      <li><code><b>window.print()</b></code>: Abre a janela de impressão do navegador </li>
+    </ul>
+  </div>
+
+  <hr>
+
+  <h2>1. innerHTML (Altera HTML)</h2>
+  <p id="demo-html">texto original.</p>
+  <button type="button" onclick="mudarHtml()">Mudar com innerHTML</button>
+
+  <hr>
+
+  <h2>2. innerText (Altera texto puro)</h2>
+  <p id="demo-texto">texto original.</p>
+  <button type="button" onclick="mudarTexto()">Mudar com innerText</button>
+
+  <hr>
+
+  <h2>3. window.alert() (Caixa de alerta)</h2>
+  <button type="button" onclick="mostrarAlerta()">Exibir Alerta</button>
+
+  <hr>
+
+  <h2>4. console.log() (Depuração)</h2>
+  <p>abrir o console do navegador (F12) para ver a mensagem gerada.</p>
+  <button type="button" onclick="mostrarConsole()">Enviar para o Console</button>
+
+  <hr>
+
+  <h2>5. window.print() (Imprimir página)</h2>
+  <button type="button" onclick="window.print()">Imprimir Página</button>
+
+  <!-- script com as funções ativadas pelos botões -->
+
+  <script>
+    function mudarHtml() {
+      document.getElementById("demo-html").innerHTML = "texto alterado com tags HTML!";
+    }
+
+    function mudarTexto() {
+      document.getElementById("demo-texto").innerText = "texto alterado ignorando as tags!";
+    }
+
+    function mostrarAlerta() {
+      alert("Olá! este é um alerta usando o JavaScript.");
+    }
+
+    function mostrarConsole() {
+      console.log("mensagem enviada para o console do navegador com sucesso!");
+      alert("Mensagem enviada! pressione F12 para verificar o console.");
+    }
+  </script>
+
+</body>
+</html>
